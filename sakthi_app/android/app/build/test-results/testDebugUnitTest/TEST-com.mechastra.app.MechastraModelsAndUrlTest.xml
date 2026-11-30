@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.mechastra.app.MechastraModelsAndUrlTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-11-11T17:05:55" hostname="NILAVARASAN" time="0.317">
+  <properties/>
+  <testcase name="all viewmodels expose public factory constructors for Compose" classname="com.mechastra.app.MechastraModelsAndUrlTest" time="0.03"/>
+  <testcase name="api client formats custom host IP cleanly" classname="com.mechastra.app.MechastraModelsAndUrlTest" time="0.254"/>
+  <testcase name="structured 7-section AI RAG response deserializes completely" classname="com.mechastra.app.MechastraModelsAndUrlTest" time="0.025"/>
+  <testcase name="machine profile json deserializes dynamically with qr token" classname="com.mechastra.app.MechastraModelsAndUrlTest" time="0.007"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

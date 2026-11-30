@@ -1,0 +1,27 @@
+R_DEF: Internal format may change without notice
+local
+color industrial_gray
+color industrial_green
+color industrial_navy_dark
+color industrial_navy_surface
+color industrial_red
+color industrial_white
+color safety_orange
+color safety_orange_light
+drawable ic_launcher_foreground
+drawable machine_cnc_mill
+drawable machine_hyd_press
+drawable machine_pump
+drawable machine_robot_weld
+drawable manual_cad_drawing
+drawable manual_service_cnc
+drawable manual_service_hyd
+drawable manual_service_robot
+drawable manual_wiring_diagram
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string app_tagline
+string scan_qr_prompt
+style Theme.MECHASTRA
+xml network_security_config

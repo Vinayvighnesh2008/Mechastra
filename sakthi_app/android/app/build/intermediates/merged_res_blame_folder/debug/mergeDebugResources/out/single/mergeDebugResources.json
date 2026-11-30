@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_manual_service_robot.png.flat",
+        "source": "com.mechastra.app-main-69:/drawable/manual_service_robot.png"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_machine_robot_weld.jpg.flat",
+        "source": "com.mechastra.app-main-69:/drawable/machine_robot_weld.jpg"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/xml_network_security_config.xml.flat",
+        "source": "com.mechastra.app-main-69:/xml/network_security_config.xml"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.mechastra.app-main-69:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_manual_service_hyd.png.flat",
+        "source": "com.mechastra.app-main-69:/drawable/manual_service_hyd.png"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.mechastra.app-main-69:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_machine_cnc_mill.jpg.flat",
+        "source": "com.mechastra.app-main-69:/drawable/machine_cnc_mill.jpg"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_manual_wiring_diagram.png.flat",
+        "source": "com.mechastra.app-main-69:/drawable/manual_wiring_diagram.png"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_manual_cad_drawing.png.flat",
+        "source": "com.mechastra.app-main-69:/drawable/manual_cad_drawing.png"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.mechastra.app-main-69:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_machine_hyd_press.jpg.flat",
+        "source": "com.mechastra.app-main-69:/drawable/machine_hyd_press.jpg"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_manual_service_cnc.png.flat",
+        "source": "com.mechastra.app-main-69:/drawable/manual_service_cnc.png"
+    },
+    {
+        "merged": "com.mechastra.app-debug-67:/drawable_machine_pump.jpg.flat",
+        "source": "com.mechastra.app-main-69:/drawable/machine_pump.jpg"
+    }
+]
